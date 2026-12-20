@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101820">
+  <meta name="description" content="ASHRAF DELIVERY - TANGER EXPRESS. توصيل الطلبات والتقضية والمشتريات في طنجة حتى لباب دارك.">
+  <title>ASHRAF DELIVERY | TANGER EXPRESS</title>
+  <style>
+    :root{--ink:#101820;--ink2:#172630;--gold:#e8bd68;--cream:#fffaf0;--muted:#66727b;--green:#20b86a}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;font-family:Tahoma,Arial,sans-serif;background:#fff;color:var(--ink);line-height:1.7}
+    a{text-decoration:none;color:inherit}
+    .wrap{width:min(1100px,92%);margin:auto}
+    header{background:var(--ink);color:white;position:sticky;top:0;z-index:5;border-bottom:1px solid #ffffff18}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:13px 0}
+    .brand{display:flex;align-items:center;gap:10px;font-weight:900;letter-spacing:.3px}
+    .logo{width:42px;height:42px;border:2px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-size:23px}
+    .brand small{display:block;color:#cbd3d8;font-size:10px;letter-spacing:2px}
+    nav{display:flex;gap:20px;font-size:14px;color:#e8edf0}
+    nav a:hover{color:var(--gold)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--gold);color:#18212a;border:0;border-radius:12px;padding:12px 19px;font-weight:800;cursor:pointer;font-size:15px}
+    .btn.dark{background:var(--ink);color:white}
+    .hero{background:radial-gradient(circle at 15% 20%,#334956 0,#172630 35%,#101820 75%);color:white;overflow:hidden}
+    .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:30px;padding:76px 0 70px}
+    .eyebrow{color:var(--gold);font-size:13px;font-weight:bold;letter-spacing:1.5px}
+    h1{font-size:clamp(34px,5vw,58px);line-height:1.2;margin:12px 0}
+    .hero p{color:#d6dfe4;max-width:560px;font-size:17px}
+    .hero-art{min-height:290px;display:grid;place-items:center;position:relative}
+    .orb{width:min(330px,75vw);aspect-ratio:1;border-radius:50%;background:linear-gradient(145deg,#eac77f,#b77b2e);display:grid;place-items:center;box-shadow:0 25px 70px #0008;position:relative}
+    .bike{font-size:125px;filter:drop-shadow(0 12px 7px #65431c55);transform:scaleX(-1)}
+    .orbit{position:absolute;inset:-18px;border:1px dashed #e8bd6880;border-radius:50%}
+    .tag{position:absolute;background:#fff;color:var(--ink);padding:10px 14px;border-radius:12px;font-weight:800;box-shadow:0 10px 30px #0003}
+    .tag.one{top:18px;right:-4px}.tag.two{bottom:20px;left:-10px}
+    section{padding:65px 0}
+    .section-head{text-align:center;margin-bottom:32px}
+    .section-head h2{font-size:30px;margin:5px 0}
+    .section-head p{color:var(--muted);margin:0}
+    .cards{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+    .card{border:1px solid #e8ecef;border-radius:18px;padding:22px;background:white;box-shadow:0 8px 25px #17263008}
+    .ico{width:52px;height:52px;border-radius:15px;background:#fff3d9;display:grid;place-items:center;font-size:27px}
+    .card h3{margin:12px 0 4px;font-size:18px}.card p{margin:0;color:var(--muted);font-size:14px}
+    .how{background:var(--cream)}
+    .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .step{background:white;border-radius:16px;padding:22px;border:1px solid #f0e6d3}
+    .num{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--ink);color:var(--gold);font-weight:bold}
+    .order{background:#f7f9fa}
+    .order-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:28px;align-items:start}
+    .order-info{background:var(--ink);color:white;border-radius:20px;padding:26px}
+    .order-info p{color:#cbd5da}
+    .contact-line{display:flex;align-items:center;gap:10px;margin:14px 0;color:#fff}
+    form{background:white;border:1px solid #e6ebee;border-radius:20px;padding:25px;box-shadow:0 12px 35px #1726300a}
+    label{display:block;font-weight:700;font-size:14px;margin:12px 0 5px}
+    input,select,textarea{width:100%;padding:13px;border:1px solid #d9e0e4;border-radius:10px;font:inherit;background:#fff}
+    input:focus,select:focus,textarea:focus{outline:2px solid #e8bd6880;border-color:#d4a64e}
+    textarea{min-height:90px;resize:vertical}
+    .form-note{font-size:12px;color:var(--muted);margin:10px 0}
+    .full{width:100%;margin-top:12px}
+    footer{background:#0b1218;color:#d7dfe3;padding:28px 0;text-align:center;font-size:13px}
+    footer strong{color:var(--gold)}
+    .wa-float{position:fixed;left:18px;bottom:18px;background:var(--green);color:white;border-radius:50px;padding:13px 18px;font-weight:bold;box-shadow:0 8px 25px #0003;z-index:6}
+    @media(max-width:800px){nav{display:none}.hero-grid,.order-grid{grid-template-columns:1fr}.hero-grid{padding:54px 0}.hero-art{min-height:260px}.cards{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:1fr}}
+    @media(max-width:430px){.cards{grid-template-columns:1fr}.brand{font-size:13px}.hero p{font-size:15px}.btn{width:100%}.tag.one{right:0}.tag.two{left:0}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#home"><span class="logo">♛</span><span>ASHRAF DELIVERY<small>TANGER EXPRESS</small></span></a>
+    <nav><a href="#services">الخدمات</a><a href="#how">كيفاش كنخدمو</a><a href="#order">اطلب دابا</a></nav>
+    <a class="btn" href="#order">اطلب خدمة</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow">خدمة التوصيل في طنجة</div>
+        <h1>طلبك حتى <span style="color:var(--gold)">لباب دارك</span></h1>
+        <p>توصيل الطلبات، التقضية والمشتريات، وخدمات التجار المحليين. كنقربو ليك اللي محتاج، بأمانة وتواصل واضح.</p>
+        <a class="btn" href="#order">دير طلبك الآن <span>←</span></a>
+      </div>
+      <div class="hero-art" aria-label="خدمة توصيل بالدراجة">
+        <div class="orb"><div class="orbit"></div><div class="bike">🛵</div></div>
+        <div class="tag one">⚡ توصيل سريع</div><div class="tag two">📍 طنجة والنواحي</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">شنو كنقدمو؟</div><h2>خدماتنا</h2><p>اختار الخدمة اللي محتاج، وصيفط لينا التفاصيل.</p></div>
+      <div class="cards">
+        <article class="card"><div class="ico">📦</div><h3>توصيل الطلبيات</h3><p>توصيل الطلبات والطرود من المحلات حتى للزبناء.</p></article>
+        <article class="card"><div class="ico">🛒</div><h3>التقضية والمشتريات</h3><p>نشريو ليك حاجياتك من السوق أو المحلات ونوصلوها.</p></article>
+        <article class="card"><div class="ico">🏪</div><h3>خدمات التجار</h3><p>مساعدة المتاجر والتجار المحليين في توصيل طلباتهم.</p></article>
+        <article class="card"><div class="ico">🛍️</div><h3>طلبات خاصة</h3><p>عندك شي حاجة بغيتي توصلها؟ تواصل معانا بالتفاصيل.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="how" id="how">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">سهلة وبسيطة</div><h2>كيفاش كتطلب؟</h2><p>ثلاث خطوات باش نوصلو ليك الخدمة.</p></div>
+      <div class="steps">
+        <div class="step"><div class="num">1</div><h3>عمر الطلب</h3><p>اختار نوع الخدمة وكتب عنوان الاستلام والتوصيل.</p></div>
+        <div class="step"><div class="num">2</div><h3>أكد معنا</h3><p>غادي نتواصلو معاك عبر WhatsApp لتأكيد التفاصيل والثمن.</p></div>
+        <div class="step"><div class="num">3</div><h3>توصّل بطلبك</h3><p>من بعد الاتفاق، كنقومو بالتوصيل حتى للعنوان ديالك.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="order" id="order">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">حنا رهن الإشارة</div><h2>طلب خدمة التوصيل</h2><p>عمر المعلومات، وغادي يتحل WhatsApp برسالة فيها تفاصيل طلبك.</p></div>
+      <div class="order-grid">
+        <aside class="order-info">
+          <div class="eyebrow">ASHRAF DELIVERY</div><h2>TANGER EXPRESS</h2>
+          <p>خدمة محلية في طنجة. الثمن ومدة التوصيل كيتأكدو معاك قبل تنفيذ الطلب.</p>
+          <div class="contact-line">📱 <span>0770828521</span></div>
+          <div class="contact-line">📍 <span>طنجة، المغرب</span></div>
+          <div class="contact-line">💬 <span>تواصل مباشر عبر WhatsApp</span></div>
+        </aside>
+        <form id="orderForm">
+          <label for="name">الاسم الكامل</label><input id="name" name="name" placeholder="دخل الاسم ديالك" required>
+          <label for="phone">رقم الهاتف</label><input id="phone" name="phone" type="tel" placeholder="06XXXXXXXX" required>
+          <label for="service">نوع الخدمة</label>
+          <select id="service" name="service" required>
+            <option value="">اختار الخدمة</option><option>توصيل طلبية</option><option>التقضية والمشتريات</option><option>توصيل منتجات تاجر</option><option>طلب خاص</option>
+          </select>
+          <label for="pickup">عنوان الاستلام / المحل</label><input id="pickup" name="pickup" placeholder="الحي أو العنوان" required>
+          <label for="dropoff">عنوان التوصيل</label><input id="dropoff" name="dropoff" placeholder="الحي أو العنوان" required>
+          <label for="details">تفاصيل إضافية</label><textarea id="details" name="details" placeholder="شنو بغيتي نشريو أو نوصلو؟ وأي معلومات أخرى..."></textarea>
+          <p class="form-note">إرسال الطلب لا يعني تأكيد الحجز. غادي نتواصلو معاك لتأكيد الثمن والتفاصيل.</p>
+          <button class="btn dark full" type="submit">صيفط الطلب عبر WhatsApp</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">© <span id="year"></span> <strong>ASHRAF DELIVERY – TANGER EXPRESS</strong> · جميع الحقوق محفوظة</div></footer>
+<a class="wa-float" href="https://wa.me/212770828521" target="_blank" rel="noopener">واتساب 💬</a>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  document.getElementById('orderForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    const v = id => document.getElementById(id).value.trim();
+    const message = [
+      'السلام عليكم، بغيت نطلب خدمة من ASHRAF DELIVERY - TANGER EXPRESS.',
+      'الاسم: ' + v('name'),
+      'الهاتف: ' + v('phone'),
+      'الخدمة: ' + v('service'),
+      'عنوان الاستلام: ' + v('pickup'),
+      'عنوان التوصيل: ' + v('dropoff'),
+      'تفاصيل: ' + (v('details') || 'لا توجد')
+    ].join('\\n');
+    window.open('https://wa.me/212770828521?text=' + encodeURIComponent(message), '_blank');
+  });
+</script>
+</body>
+</html>
